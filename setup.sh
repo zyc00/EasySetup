@@ -5,6 +5,7 @@ cp .tmux.conf /home/root
 
 # Setup Vim
 apt install -y cmake curl
+git submodule update --init --recursive
 cd neovim
 make CMAKE_BUILD_TYPE=RelWithDebInfo
 make install
